@@ -2,4 +2,4 @@
 
 [Экология](https://github.com/YumiSikei/6th_sem_BMSTU/wiki/Экология)
 
-[Основы Межличностного Общения]
+[Основы Межличностного Общения](https://github.com/YumiSikei/6th_sem_BMSTU/wiki/Основы-Межличностного-Общения)
